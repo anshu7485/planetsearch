@@ -1,0 +1,51 @@
+nohup: ignoring input
+/home/raushan/Documents/NasaSpaceProject/exoplanet-backend/venv/lib/python3.12/site-packages/sklearn/base.py:442: InconsistentVersionWarning: Trying to unpickle estimator DecisionTreeClassifier from version 1.6.1 when using version 1.7.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/raushan/Documents/NasaSpaceProject/exoplanet-backend/venv/lib/python3.12/site-packages/sklearn/base.py:442: InconsistentVersionWarning: Trying to unpickle estimator RandomForestClassifier from version 1.6.1 when using version 1.7.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+/home/raushan/Documents/NasaSpaceProject/exoplanet-backend/venv/lib/python3.12/site-packages/sklearn/base.py:442: InconsistentVersionWarning: Trying to unpickle estimator DecisionTreeClassifier from version 1.6.1 when using version 1.7.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+/home/raushan/Documents/NasaSpaceProject/exoplanet-backend/venv/lib/python3.12/site-packages/sklearn/base.py:442: InconsistentVersionWarning: Trying to unpickle estimator RandomForestClassifier from version 1.6.1 when using version 1.7.2. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+ * Debugger is active!
+ * Debugger PIN: 154-574-555
+127.0.0.1 - - [04/Oct/2025 11:44:21] "GET / HTTP/1.1" 200 -
+/home/raushan/Documents/NasaSpaceProject/exoplanet-backend/venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+127.0.0.1 - - [04/Oct/2025 11:44:31] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:45:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:45:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:45:25] "OPTIONS /api/predict HTTP/1.1" 200 -
+/home/raushan/Documents/NasaSpaceProject/exoplanet-backend/venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+127.0.0.1 - - [04/Oct/2025 11:45:25] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:45:27] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:45:28] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:45:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:45:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:46:08] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:46:08] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:46:15] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:46:31] "OPTIONS /api/predict HTTP/1.1" 200 -
+/home/raushan/Documents/NasaSpaceProject/exoplanet-backend/venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+127.0.0.1 - - [04/Oct/2025 11:46:31] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:47:17] "OPTIONS /api/predict HTTP/1.1" 200 -
+/home/raushan/Documents/NasaSpaceProject/exoplanet-backend/venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+127.0.0.1 - - [04/Oct/2025 11:47:17] "POST /api/predict HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:48:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 11:48:39] "GET / HTTP/1.1" 200 -
+/home/raushan/Documents/NasaSpaceProject/exoplanet-backend/venv/lib/python3.12/site-packages/sklearn/utils/validation.py:2749: UserWarning: X does not have valid feature names, but RandomForestClassifier was fitted with feature names
+  warnings.warn(
+127.0.0.1 - - [04/Oct/2025 11:49:10] "POST /api/predict HTTP/1.1" 200 -
